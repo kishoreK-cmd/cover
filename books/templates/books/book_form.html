@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Details</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f0e8;
+            text-align: center;
+            padding: 30px;
+        }
+        form {
+            background: white;
+            padding: 30px;
+            max-width: 450px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+        button {
+            background: #a66a3f;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Book Details</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save Book</button>
+</form>
+
+<p><a href="{% url 'book_list' %}">Back to Gallery</a></p>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Book</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f0e8;
+            text-align: center;
+            padding: 80px;
+        }
+        .box {
+            background: white;
+            padding: 35px;
+            max-width: 450px;
+            margin: auto;
+            border-radius: 12px;
+        }
+        button {
+            background: #c0392b;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Delete Book</h1>
+    <p>Are you sure you want to delete "{{ book.title }}"?</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Confirm Delete</button>
+    </form>
+
+    <p><a href="{% url 'book_list' %}">Cancel</a></p>
+</div>
+
+</body>
+</html>
