@@ -53,13 +53,12 @@ from django.contrib import admin
 from .models import Book
 
 admin.site.register(Book)
+```
 
 ## OUTPUT:
 
-c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 081415.png
-
-c:\Users\acer\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 081751.png
-
+![alt text](<Screenshot 2026-12-19 081415.png>)
+![alt text](<Screenshot 2026-12-19 081751.png>)
 
 ## RESULT:
 The program for designing book front cover page using HTML and CSS is completed successfully.
